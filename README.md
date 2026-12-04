@@ -34,3 +34,16 @@ pip install -e train/OpenRLHF
 bash train/train_llama.sh TRAIN.jsonl LLAMA_MODEL LLAMA_OUTPUT
 bash train/train_qwen.sh TRAIN.jsonl QWEN_MODEL QWEN_OUTPUT
 ```
+
+## Citation
+
+If you use our datasets, models, or code, or find them helpful, please cite our paper:
+
+```bib
+@article{xin2026ideareward,
+  title={IdeaReward: Benchmarking and Training Reward Models for Research Idea Generation},
+  author={Xin, Amy and Xu, Xinming and Qi, Yunjia and Xu, Bin and Hou, Lei and Li, Juanzi},
+  journal={arXiv preprint arXiv:2611.36487},
+  year={2026}
+}
+```
